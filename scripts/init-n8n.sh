@@ -32,6 +32,5 @@ npx --yes n8nac init \
 echo ""
 echo "Bootstrap complete."
 echo "Next steps:"
-echo "  1. Run: bd prime"
-echo "  2. Run: npm run validate:workflows"
-echo "  3. Push a workflow with: npx --yes n8nac push <full-path-to-workflow.ts> --verify"
+echo "  1. Run: npm run validate:workflows"
+echo "  2. Push a workflow with: npx --yes n8nac push <full-path-to-workflow.ts> --verify"
